@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PhishBlocker MVP",
+  "version": "1.0",
+  "description": "Detects phishing sites and blocks them",
+  "permissions": [
+    "tabs",
+    "storage",
+    "notifications",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}     
+
